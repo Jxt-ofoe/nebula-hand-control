@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Hand Control",
+  "description": "A cinematic, interactive 3D particle experience controlled by hand gestures and computer vision. Morph shapes and generate audio in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
